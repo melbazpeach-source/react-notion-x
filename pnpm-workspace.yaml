@@ -29,7 +29,7 @@ catalog:
   lodash.throttle: ^4.1.1
   lqip-modern: ^2.1.0
   memoize: ^10.1.0
-  next: ^16.0.10
+  next: ^16.2.6
   normalize-url: ^8.0.1
   npm-run-all2: ^8.0.4
   ofetch: ^1.4.1
